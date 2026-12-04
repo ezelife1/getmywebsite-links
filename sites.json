@@ -6,14 +6,14 @@
     "repo": "https://github.com/ezelife1/aandflandscaping"
   },
   {
-    "name": "A & K landscaping",
+    "name": "A&A Waste Removal",
+    "repo": "https://github.com/ezelife1/aandawasteremoval"
+  },
+  {
+    "name": "A&K Landscaping",
     "website": "https://aandklandscaping.co.uk/",
     "preview": "https://preview.getmywebsite.uk/ak-landscaping/",
     "repo": "https://github.com/ezelife1/aandklandscaping"
-  },
-  {
-    "name": "A&A Waste Removal",
-    "repo": "https://github.com/ezelife1/aandawasteremoval"
   },
   {
     "name": "AB Paving",
@@ -48,6 +48,7 @@
   },
   {
     "name": "CM Property Maintenance",
+    "preview": "https://ezelife1.github.io/cmpropertymaintenance/",
     "repo": "https://github.com/ezelife1/cmpropertymaintenance"
   },
   {
@@ -72,7 +73,13 @@
   },
   {
     "name": "Edinburgh Loft Solutions",
+    "preview": "https://ezelife1.github.io/edinburghloft/",
     "repo": "https://github.com/ezelife1/edinburghloft"
+  },
+  {
+    "name": "Elusions",
+    "website": "https://elusionsmaleescorts.co.uk/",
+    "repo": "https://github.com/ezelife1/elusions"
   },
   {
     "name": "Green's Paving, Landscaping & Flat Roofing",
@@ -91,6 +98,7 @@
   },
   {
     "name": "Integra Property Services",
+    "preview": "https://ezelife1.github.io/integra/",
     "repo": "https://github.com/ezelife1/integra"
   },
   {
@@ -106,6 +114,7 @@
   },
   {
     "name": "LA Fen Scapes",
+    "preview": "https://ezelife1.github.io/la-fen-scapes/",
     "repo": "https://github.com/ezelife1/la-fen-scapes"
   },
   {
@@ -176,6 +185,7 @@
   },
   {
     "name": "Van Man Jays",
+    "preview": "https://ezelife1.github.io/vanmanjays/",
     "repo": "https://github.com/ezelife1/vanmanjays"
   },
   {
@@ -440,7 +450,7 @@
     "preview": "https://preview.getmywebsite.uk/gem-landscaping-leicestershire/"
   },
   {
-    "name": "GemmaLous Beauty Bar",
+    "name": "GemmaLous Beauty Bar & The Ink Room",
     "preview": "https://preview.getmywebsite.uk/gemmalous-beauty-bar-and-the-ink-room/"
   },
   {
